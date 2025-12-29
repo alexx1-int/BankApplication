@@ -66,10 +66,10 @@ ___________________________________________________________
 Формат файлов данных
 
 clients.txt:
-<id>;<lastName>;<phone>
+id;lastName;phone
 
 accounts.txt:
-<accountId>;<clientId>;<balance>
+accountId;clientId;balance
 
 Кодировка файлов — UTF-8.
 ___________________________________________________________
